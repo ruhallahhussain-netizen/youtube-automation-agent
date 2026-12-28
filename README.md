@@ -1,3 +1,4 @@
+یوٹیوب کنٹنٹ ویڈیو
 # <img src="dashboard/mark.svg" width="34" alt=""> YouTube Automation Agent
 
 **Turn a topic, article or GitHub repository into a narrated YouTube video and vertical Shorts.** This self-hosted AI video generator lets you edit the script before paying for media, fix individual scenes and download the finished files. Connect a channel when you want to schedule uploads and learn from retention data.
